@@ -1,0 +1,7 @@
+# 1. Introdução:
+
+## 1.1. O problema ou oportunidade percebida.
+  De acordo com o site oficial do Serasa, mais de 71 milhões de brasileiros estão com alguma irregularidade no cadastro de pessoa física (CPF). Tal estatística ocorre devido ao fato da educação financeira brasileira ser muito básica, quando existe. Dessa maneira, a ideia é desenvolver um aplicativo financeiro simples e intuitivo, para ajudar famílias a se organizarem financeiramente e diminuir esse número de pessoas com o “nome sujo”, que somam aproximadamente ⅓ de toda a população de nosso país.
+
+## 1.2. Descrição básica da solução proposta.
+  O software funcionará em torno de um calendário, ao qual os usuários poderão se organizar com as datas de fechamentos de contas, datas de recebimentos de salário, fechamento de cartão de crédito e etc. Além disso, será possível registrar seu patrimônio financeiro e limites de crédito disponíveis. Dessa maneira, o software irá monitorar a saúde financeira da família ou indivíduo, alertando quando os gastos estiverem mais altos que a receita, e caso esteja no prejuízo, calcular soluções e oferecer ao usuário, além de uma estimativa de quando sua saúde financeira estará normalizada novamente.
